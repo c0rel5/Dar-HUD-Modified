@@ -1,13 +1,15 @@
 # Dar HUD — Custom Layout
 
-A modified version of [Dar HUD](https://github.com/DarSitam/darhud) for **Team Fortress 2** with a tweaked UI layout.
+[![License: MIT](https://shields.io)](LICENSE)
+
+A modified version of [Dar HUD](https://github.com) for **Team Fortress 2** with a tweaked UI layout.
 
 ## Changes
 * Repositioned the **Health (HP)** indicator.
 * Repositioned the **Ammo** counter.
 
 ## Preview
-![HUD Preview](ссылка-на-твой-скриншот.png)
+![HUD Preview](hud%20preview.jpg)
 
 ## Installation
 1. Click the green **Code** button above and select **Download ZIP** (or download from [Releases](../../releases)).
@@ -17,5 +19,8 @@ A modified version of [Dar HUD](https://github.com/DarSitam/darhud) for **Team F
 4. Launch Team Fortress 2.
 
 ## Credits
-* Original **Dar HUD** created by [DarSitam](https://github.com/DarSitam).
+* Original **Dar HUD** created by [DarSitam](https://github.com).
 * Layout modifications by **c0rel5**.
+
+## License
+Distributed under the [MIT License](LICENSE).
